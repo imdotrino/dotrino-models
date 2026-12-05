@@ -34,5 +34,10 @@
   "devDependencies": {
     "@types/node": "22.19.1",
     "typescript": "5.9.3"
+  },
+  "dotrino": {
+    "release": {
+      "check": "npm install && npm run type-check && npm test && { command -v cargo >/dev/null || curl -sSf https://sh.rustup.rs | sh -s -- -y --profile minimal; } && export PATH=$HOME/.cargo/bin:$PATH && apt-get update -q && apt-get install -y -q --no-install-recommends libxkbcommon-dev libwayland-dev && cargo test --manifest-path desktop/Cargo.toml && npx --yes @dotrino/roadmap@latest check"
+    }
   }
 }

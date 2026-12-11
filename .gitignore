@@ -1,5 +1,4 @@
 node_modules/
 .claude/
 desktop/target/
-.npmrc
 *.tgz
